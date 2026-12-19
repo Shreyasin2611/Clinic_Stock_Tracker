@@ -25,6 +25,7 @@ https://clinic-stock-tracker-71c33.web.app
 - React Router
 - Firebase Authentication
 - Cloud Firestore
+- GitHub for version control and source-code management
 - ESLint
 
 The frontend communicates with Firebase through the Firebase JavaScript SDK and service modules. There is no separate custom API server. Firestore subscriptions keep displayed inventory data updated when records change.
